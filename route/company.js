@@ -569,4 +569,7 @@ router.post('/complain/create', isAuth, complainUpload('complain_img'), Complain
 router.get('/complain/data/:status', isAuth, ComplainController.getComplainAPIController)
 router.post('/complain/data/:id/:code', isAuth, ComplainController.postComplainAPIController)
 
+//This route is for dashboard
+router.get("/dashboard/get/data", isAuth, dashboardController?.getDashboardDataAPI)
+
 module.exports = router
